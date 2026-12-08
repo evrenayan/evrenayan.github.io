@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>Kakehi press files</title><meta name="robots" content="noindex">
+<p id="s">Sending press files…</p>
+<script>
+// Hands this folder's press images to the store console window that opened it.
+const ALLOWED=['https://appstoreconnect.apple.com','https://play.google.com'];
+const names=(new URLSearchParams(location.search).get('f')||'').split(',').filter(n=>/^[\w.-]+\.png$/.test(n));
+(async()=>{const files=[];for(const n of names){const r=await fetch(n,{cache:'no-store'});if(r.ok)files.push(new File([await r.blob()],n,{type:'image/png'}));}
+ if(window.opener)for(const o of ALLOWED)try{opener.postMessage({kakehi:true,files},o)}catch(e){}
+ document.getElementById('s').textContent='Sent '+files.length+' file(s). You can close this window.';})();
+</script>
