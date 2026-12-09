@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0d">
+<title>Gizlilik Politikası · Fit Check Roast</title>
+<meta name="description" content="Fit Check Roast fotoğraflarınızı, cihaz kimliğinizi, satın alımlarınızı ve reklam verilerini nasıl işler.">
+<link rel="canonical" href="https://evrenayan.github.io/fit-check-roast/privacy.html">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Fit Check Roast</a><nav><a href="#turkce">Türkçe</a><a href="#english">English</a></nav></header>
+<main>
+
+<section id="turkce">
+<h1>Gizlilik Politikası</h1>
+<p class="date">Yürürlük tarihi: 9 Aralık 2026 · Geliştirici: Evren Ayan · İletişim: <a href="mailto:evrenayan@gmail.com">evrenayan@gmail.com</a></p>
+
+<div class="notice"><p>Fit Check Roast hesap istemez. Çektiğiniz veya seçtiğiniz kombin fotoğrafı yalnızca analiz için yapay zekâ sağlayıcısına gönderilir; <strong>bizim sunucularımızda veya veritabanımızda saklanmaz ve loglanmaz.</strong></p></div>
+
+<h2>1. Fotoğraflar</h2>
+<ul>
+<li>Kamera ile çektiğiniz ya da galeriden seçtiğiniz fotoğraf, cihazınızda küçültülür ve şifreli bağlantıyla (HTTPS) sunucumuza (Cloudflare Workers) gönderilir.</li>
+<li>Sunucumuz fotoğrafı yalnızca bellekte tutar, analiz için OpenAI'ye iletir ve yanıt döndükten sonra atar. Fotoğraf diske, veritabanına veya loglara yazılmaz.</li>
+<li>OpenAI, API isteklerini yanıtları saklamadan işler; ancak kötüye kullanımı izlemek için girdileri en fazla 30 gün tutabilir ve bu verileri model eğitimi için kullanmaz. Ayrıntılar: <a href="https://openai.com/policies/privacy-policy" rel="noopener">OpenAI Gizlilik Politikası</a>.</li>
+<li>Fit Battle'da iki fotoğraf aynı şekilde işlenir. Başkasının fotoğrafını yüklüyorsanız o kişinin iznini almak sizin sorumluluğunuzdadır.</li>
+<li>Paylaşım kartı yalnızca siz "Kaydet" veya "Paylaş"a dokunduğunuzda cihazınıza kaydedilir ya da seçtiğiniz uygulamaya gönderilir.</li>
+</ul>
+
+<h2>2. Cihaz kimliği ve kullanım hakları</h2>
+<p>Uygulama ilk açılışta rastgele bir cihaz kimliği oluşturur ve cihazınızın güvenli deposunda saklar. Bu kimlik adınızı, e-postanızı veya telefon numaranızı içermez. Sunucumuz bu kimlikle şunları tutar:</p>
+<ul>
+<li>günlük ücretsiz hak sayısı, reklamla kazanılan ek haklar, satın alınan krediler ve Pro üyelik durumu;</li>
+<li>aynı isteğin iki kez işlenmesini önlemek için kısa ömürlü istek kayıtları.</li>
+</ul>
+<p>Teknik loglarda yalnızca kısaltılmış cihaz kimliği, istek kimliği, hata türü ve süre gibi bilgiler bulunur. Bu kayıtlar hizmetin çalışması, kötüye kullanımın önlenmesi ve hata ayıklama için kullanılır.</p>
+
+<h2>3. Satın alımlar</h2>
+<p>Abonelikler ve krediler Apple App Store veya Google Play üzerinden satılır; ödeme bilgilerinizi biz görmeyiz. Satın alımları doğrulamak için RevenueCat kullanılır: RevenueCat'e cihaz kimliğiniz, satın alınan ürün, işlem kimliği, ülke ve fiyat bilgileri iletilir. Ayrıntılar: <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat Gizlilik Politikası</a>.</p>
+
+<h2>4. Reklamlar</h2>
+<p>Uygulama, ek hak kazanmak için isteğe bağlı ödüllü reklamlar gösterir (Google AdMob). AdMob; reklam kimliği, IP adresi, cihaz ve uygulama bilgileri ile reklam etkileşimlerini işleyebilir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlardan önce Google'ın rıza formu gösterilir. iOS'ta kişiselleştirilmiş reklamlar yalnızca Uygulama İzleme Şeffaflığı iznini verirseniz kullanılır. Reklam kimliğinizi cihaz ayarlarından sıfırlayabilir veya kişiselleştirmeyi kapatabilirsiniz. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google'ın iş ortağı uygulamalarındaki veri kullanımı</a>.</p>
+
+<h2>5. Verilerin paylaşımı</h2>
+<p>Verilerinizi satmayız. Veriler yalnızca hizmeti sunmak için yukarıdaki hizmet sağlayıcılarla paylaşılır: Cloudflare (sunucu altyapısı), OpenAI (fotoğraf analizi), RevenueCat (satın alma doğrulama), Google AdMob (reklamlar), Apple ve Google (mağaza ve ödeme). Bu sağlayıcılar verileri Türkiye dışındaki ülkelerde, özellikle ABD'de işleyebilir.</p>
+
+<h2>6. Saklama süresi ve silme</h2>
+<ul>
+<li>Fotoğraflar: sunucumuzda saklanmaz (OpenAI tarafında en fazla 30 gün kötüye kullanım kaydı).</li>
+<li>Hak ve kredi kayıtları: silinmesini isteyene kadar; aynı isteğin tekrarını önleyen istek kayıtları kısa süre sonra otomatik silinir.</li>
+<li>Teknik loglar: en fazla 30 gün.</li>
+</ul>
+<p>Uygulamayı silmek cihazınızdaki kimliği kaldırır; bundan sonra sunucudaki kayıtlar size bağlanamaz. Sunucudaki hak ve kredi kayıtlarının silinmesini istiyorsanız <a href="mailto:evrenayan@gmail.com">evrenayan@gmail.com</a> adresine yazın; kaydınızı bulmak için mağaza makbuzunuzdaki işlem numarasını isteyebiliriz. Kayıtlar silindiğinde kalan kredileriniz de silinir.</p>
+
+<h2>7. Haklarınız (KVKK ve GDPR)</h2>
+<p>Verilerinize erişme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve şikâyette bulunma haklarına sahipsiniz. Talepleriniz için <a href="mailto:evrenayan@gmail.com">evrenayan@gmail.com</a> adresine yazabilirsiniz. Türkiye'de Kişisel Verileri Koruma Kurumu'na, AB'de bulunduğunuz ülkenin veri koruma otoritesine başvurabilirsiniz.</p>
+
+<h2>8. Çocuklar</h2>
+<p>Fit Check Roast 18 yaş ve üzeri kullanıcılar içindir. 18 yaşından küçüklerden bilerek veri toplamayız.</p>
+
+<h2>9. Güvenlik</h2>
+<p>Tüm bağlantılar HTTPS ile şifrelenir. Sunucuya yapılan istekler cihaz kimliği ve hız sınırlarıyla korunur.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Önemli değişiklikleri bu sayfada ve gerektiğinde uygulama içinde duyururuz.</p>
+</section>
+
+<hr>
+
+<section id="english" lang="en">
+<h1>Privacy Policy</h1>
+<p class="date">Effective 9 December 2026 · Developer: Evren Ayan · Contact: <a href="mailto:evrenayan@gmail.com">evrenayan@gmail.com</a></p>
+
+<div class="notice"><p>Fit Check Roast does not require an account. The outfit photo you take or pick is sent to an AI provider only to be analysed; <strong>it is never stored or logged on our servers or in our database.</strong></p></div>
+
+<h2>1. Photos</h2>
+<ul>
+<li>The photo you take with the camera or pick from your library is resized on your device and sent to our server (Cloudflare Workers) over an encrypted HTTPS connection.</li>
+<li>Our server keeps the photo in memory only, forwards it to OpenAI for analysis and discards it once the answer arrives. It is never written to disk, a database or logs.</li>
+<li>OpenAI processes API requests without storing responses, but may keep inputs for up to 30 days for abuse monitoring and does not use them to train its models. See the <a href="https://openai.com/policies/privacy-policy" rel="noopener">OpenAI Privacy Policy</a>.</li>
+<li>In Fit Battle both photos are handled the same way. If you upload someone else's photo, you are responsible for having their permission.</li>
+<li>The share card is saved to your device or sent to the app you choose only when you tap "Save" or "Share".</li>
+</ul>
+
+<h2>2. Device identifier and usage allowance</h2>
+<p>On first launch the app creates a random device identifier and keeps it in your device's secure storage. It does not contain your name, email or phone number. Our server uses it to keep:</p>
+<ul>
+<li>your daily free uses, extra uses earned from ads, purchased credits and Pro status;</li>
+<li>short-lived request records that prevent the same request from being processed twice.</li>
+</ul>
+<p>Technical logs contain only a shortened device identifier, request ID, error type and timing. They are used to run the service, prevent abuse and fix errors.</p>
+
+<h2>3. Purchases</h2>
+<p>Subscriptions and credits are sold through the Apple App Store or Google Play; we never see your payment details. Purchases are verified with RevenueCat, which receives your device identifier, the product bought, the transaction ID, country and price. See the <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat Privacy Policy</a>.</p>
+
+<h2>4. Ads</h2>
+<p>The app shows optional rewarded ads (Google AdMob) that let you earn extra uses. AdMob may process your advertising ID, IP address, device and app information and ad interactions. In the European Economic Area, the UK and Switzerland, Google's consent form is shown before ads. On iOS, personalised ads are used only if you allow App Tracking Transparency. You can reset your advertising ID or turn off personalisation in your device settings. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data from partner apps</a>.</p>
+
+<h2>5. Sharing</h2>
+<p>We do not sell your data. Data is shared only with the service providers above, to provide the service: Cloudflare (server infrastructure), OpenAI (photo analysis), RevenueCat (purchase verification), Google AdMob (ads), and Apple and Google (stores and payments). These providers may process data outside your country, in particular in the United States.</p>
+
+<h2>6. Retention and deletion</h2>
+<ul>
+<li>Photos: not stored on our server (up to 30 days of abuse-monitoring records at OpenAI).</li>
+<li>Allowance and credit records: until you ask us to delete them; request records that prevent duplicates are deleted automatically after a short time.</li>
+<li>Technical logs: at most 30 days.</li>
+</ul>
+<p>Deleting the app removes the identifier from your device; after that, server records can no longer be linked to you. To have your allowance and credit records deleted from our server, email <a href="mailto:evrenayan@gmail.com">evrenayan@gmail.com</a>; we may ask for the transaction ID on your store receipt to find your record. Any remaining credits are deleted with the records.</p>
+
+<h2>7. Your rights (GDPR and KVKK)</h2>
+<p>You can ask to access, correct or delete your data, object to processing, and complain to a data protection authority. Send requests to <a href="mailto:evrenayan@gmail.com">evrenayan@gmail.com</a>.</p>
+
+<h2>8. Children</h2>
+<p>Fit Check Roast is intended for users aged 18 and over. We do not knowingly collect data from anyone under 18.</p>
+
+<h2>9. Security</h2>
+<p>All connections are encrypted with HTTPS. Requests to our server are protected by device identifiers and rate limits.</p>
+
+<h2>10. Changes</h2>
+<p>We may update this policy. We will announce important changes on this page and, where needed, in the app.</p>
+</section>
+
+</main>
+<footer>© 2026 Evren Ayan · <a href="index.html">Fit Check Roast</a></footer>
+</body>
+</html>
